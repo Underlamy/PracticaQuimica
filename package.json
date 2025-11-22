@@ -1,0 +1,23 @@
+{
+  "name": "practica",
+  "version": "1.0.0",
+  "description": "Practica de quimica",
+  "homepage": "https://github.com/Underlamy/PracticaQuimica#readme",
+  "bugs": {
+    "url": "https://github.com/Underlamy/PracticaQuimica/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Underlamy/PracticaQuimica.git"
+  },
+  "license": "ISC",
+  "author": "Fernando Cazares Tapia",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1"
+  }
+}
